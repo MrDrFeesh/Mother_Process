@@ -1,0 +1,24 @@
+{
+  "name": "MotherProcess",
+  "tree": {
+    "$className": "DataModel",
+
+    "ReplicatedStorage": { "$path": "src/ReplicatedStorage" },
+
+    "ServerStorage":      { "$path": "src/ServerStorage" },
+
+    "ServerScriptService":{ "$path": "src/ServerScriptService" },
+
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": { "$path": "src/StarterPlayer/StarterPlayerScripts" }
+    },
+
+    "StarterGui":         { "$path": "src/StarterGui" },
+
+    "Workspace": {
+      "$className": "Workspace",
+      "Runtime": { "$path": "src/Workspace/Runtime" }
+    }
+  }
+}
